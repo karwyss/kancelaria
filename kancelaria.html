@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notariusz Andrychów – Kancelaria Notarialna Barbara Komar-Wdowik</title>
+  <meta name="description" content="Kancelaria Notarialna Barbara Komar-Wdowik w Andrychowie. Profesjonalne usługi notarialne: akty notarialne, umowy sprzedaży nieruchomości, darowizny, pełnomocnictwa. Notariusz Andrychów – zaufaj doświadczeniu." />
+  <meta name="keywords" content="notariusz Andrychów, kancelaria notarialna Andrychów, akty notarialne Andrychów, notariusz Andrychów umowy, notariusz Andrychów pełnomocnictwo, notariusz Andrychów darowizna" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Notariusz Andrychów – Kancelaria Notarialna Barbara Komar-Wdowik" />
+  <meta property="og:description" content="Profesjonalne usługi notarialne w Andrychowie. Akty notarialne, umowy, darowizny, pełnomocnictwa." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <link rel="canonical" href="https://notariusz-andrychow.pl/" />
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Kancelaria Notarialna Barbara Komar-Wdowik",
+    "description": "Profesjonalne usługi notarialne w Andrychowie: akty notarialne, umowy sprzedaży nieruchomości, darowizny, pełnomocnictwa, poświadczenia dokumentów.",
+    "url": "https://notariusz-andrychow.pl",
+    "telephone": "+48-000-000-000",
+    "email": "kancelaria@notariusz-andrychow.pl",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Krakowska 140a",
+      "addressLocality": "Andrychów",
+      "postalCode": "34-120",
+      "addressCountry": "PL"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 49.8543,
+      "longitude": 19.3393
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "08:00",
+        "closes": "16:00"
+      }
+    ],
+    "areaServed": {
+      "@type": "City",
+      "name": "Andrychów"
+    },
+    "priceRange": "$$",
+    "hasMap": "https://maps.google.com/?q=Krakowska+140a+Andrychow"
+  }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#050c1a',
+              900: '#0a1628',
+              800: '#0f2040',
+              700: '#152a52',
+              600: '#1d3968',
+            },
+            gold: {
+              300: '#e8d5a3',
+              400: '#d4b878',
+              500: '#c4a45a',
+              600: '#a8893c',
+            },
+            cream: {
+              50: '#fdf9f3',
+              100: '#f9f1e4',
+              200: '#f0e4cc',
+            }
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background-color: #fdf9f3; color: #0a1628; }
+    .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+    #navbar { transition: background 0.4s ease, box-shadow 0.4s ease; }
+    #navbar.scrolled { background: rgba(5,12,26,0.97) !important; box-shadow: 0 2px 32px rgba(0,0,0,0.25); }
+
+    .hero-bg {
+      background: linear-gradient(135deg, #050c1a 0%, #0f2040 45%, #152a52 100%);
+      position: relative; overflow: hidden;
+    }
+    .hero-bg::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse 60% 50% at 70% 40%, rgba(196,164,90,0.12) 0%, transparent 70%),
+                  radial-gradient(ellipse 40% 60% at 10% 80%, rgba(21,42,82,0.8) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .hero-lines {
+      position: absolute; inset: 0;
+      background-image: repeating-linear-gradient(-45deg, transparent, transparent 60px, rgba(196,164,90,0.025) 60px, rgba(196,164,90,0.025) 61px);
+      pointer-events: none;
+    }
+    .hero-ornament { width:1px; background:linear-gradient(to bottom,transparent,rgba(196,164,90,0.6),transparent); height:80px; margin:0 auto; }
+    .gold-line { width:48px; height:2px; background:linear-gradient(to right,#c4a45a,#e8d5a3); border-radius:2px; }
+
+    .service-card { transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; border:1px solid rgba(196,164,90,0.15); }
+    .service-card:hover { transform:translateY(-6px); box-shadow:0 20px 60px rgba(10,22,40,0.12); border-color:rgba(196,164,90,0.45); }
+    .service-icon { width:52px; height:52px; background:linear-gradient(135deg,rgba(196,164,90,0.15),rgba(196,164,90,0.05)); border:1px solid rgba(196,164,90,0.3); border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:1.4rem; }
+
+    .testimonial-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+    .testimonial-card:hover { transform:translateY(-4px); box-shadow:0 16px 48px rgba(10,22,40,0.1); }
+
+    .faq-item details summary { cursor:pointer; list-style:none; }
+    .faq-item details summary::-webkit-details-marker { display:none; }
+    .faq-item details[open] .faq-arrow { transform:rotate(180deg); }
+    .faq-arrow { transition:transform 0.3s ease; }
+    .faq-item details[open] summary { color:#c4a45a; }
+
+    .btn-gold { background:linear-gradient(135deg,#c4a45a,#d4b878); color:#050c1a; font-weight:500; transition:transform 0.2s ease,box-shadow 0.2s ease,filter 0.2s ease; }
+    .btn-gold:hover { transform:translateY(-2px); box-shadow:0 8px 32px rgba(196,164,90,0.45); filter:brightness(1.08); }
+    .btn-outline { border:1.5px solid rgba(196,164,90,0.6); color:#e8d5a3; transition:background 0.2s ease,color 0.2s ease,border-color 0.2s ease; }
+    .btn-outline:hover { background:rgba(196,164,90,0.1); border-color:#c4a45a; color:#c4a45a; }
+
+    .section-dark { background:linear-gradient(160deg,#050c1a 0%,#0a1628 100%); }
+    .section-light { background:#fdf9f3; }
+    .section-cream { background:#f9f1e4; }
+
+    .stat-number { font-family:'Cormorant Garamond',serif; font-size:3rem; font-weight:600; color:#c4a45a; line-height:1; }
+
+    .form-input { border:1.5px solid rgba(10,22,40,0.15); transition:border-color 0.2s ease,box-shadow 0.2s ease; background:white; }
+    .form-input:focus { outline:none; border-color:#c4a45a; box-shadow:0 0 0 3px rgba(196,164,90,0.12); }
+
+    #mobile-menu { display:none; }
+    #mobile-menu.open { display:block; }
+
+    .fade-in { opacity:0; transform:translateY(24px); transition:opacity 0.7s ease,transform 0.7s ease; }
+    .fade-in.visible { opacity:1; transform:translateY(0); }
+
+    .stars { color:#c4a45a; letter-spacing:2px; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-transparent" role="navigation" aria-label="Główna nawigacja">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#strona-glowna" class="flex flex-col" aria-label="Kancelaria Notarialna – strona główna">
+      <span class="font-serif text-lg font-semibold text-white leading-tight">Kancelaria Notarialna</span>
+      <span class="font-sans text-xs text-gold-400 tracking-widest uppercase">Barbara Komar-Wdowik</span>
+    </a>
+    <ul class="hidden md:flex items-center gap-8" role="list">
+      <li><a href="#strona-glowna" class="text-white/80 hover:text-gold-400 text-sm transition-colors duration-200">Strona główna</a></li>
+      <li><a href="#uslugi" class="text-white/80 hover:text-gold-400 text-sm transition-colors duration-200">Usługi</a></li>
+      <li><a href="#opinie" class="text-white/80 hover:text-gold-400 text-sm transition-colors duration-200">Opinie</a></li>
+      <li><a href="#kontakt" class="btn-gold px-5 py-2 rounded-full text-sm">Kontakt</a></li>
+    </ul>
+    <button id="menu-btn" class="md:hidden text-white p-2" aria-label="Otwórz menu" aria-expanded="false">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-navy-950/98 border-t border-gold-600/20">
+    <ul class="flex flex-col py-4 px-6 gap-1" role="list">
+      <li><a href="#strona-glowna" class="block py-3 text-white/80 hover:text-gold-400 text-sm transition-colors" onclick="closeMobileMenu()">Strona główna</a></li>
+      <li><a href="#uslugi" class="block py-3 text-white/80 hover:text-gold-400 text-sm transition-colors" onclick="closeMobileMenu()">Usługi</a></li>
+      <li><a href="#opinie" class="block py-3 text-white/80 hover:text-gold-400 text-sm transition-colors" onclick="closeMobileMenu()">Opinie</a></li>
+      <li><a href="#kontakt" class="block py-3 text-gold-400 text-sm font-medium" onclick="closeMobileMenu()">Kontakt</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="strona-glowna" class="hero-bg min-h-screen flex flex-col justify-center pt-24 pb-20" aria-label="Sekcja główna">
+  <div class="hero-lines" aria-hidden="true"></div>
+  <div class="relative max-w-6xl mx-auto px-6 w-full">
+    <div class="max-w-3xl">
+      <div class="flex items-center gap-3 mb-8 fade-in">
+        <div class="gold-line"></div>
+        <span class="font-sans text-gold-400 text-xs tracking-widest uppercase">Andrychów · Małopolska</span>
+      </div>
+      <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl text-white font-light leading-tight mb-6 fade-in" style="transition-delay:0.1s">
+        Notariusz Andrychów –<br>
+        <em class="text-gold-400 not-italic">Kancelaria Notarialna</em><br>
+        <span class="text-white/90">Barbara Komar-Wdowik</span>
+      </h1>
+      <div class="hero-ornament mb-8 fade-in" style="transition-delay:0.2s" aria-hidden="true"></div>
+      <p class="font-sans text-white/70 text-lg md:text-xl leading-relaxed mb-10 max-w-xl fade-in" style="transition-delay:0.25s">
+        Profesjonalne usługi notarialne, rzetelne doradztwo prawne oraz wieloletnie doświadczenie na służbie mieszkańców Andrychowa i okolic.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 fade-in" style="transition-delay:0.35s">
+        <a href="#kontakt" class="btn-gold px-8 py-4 rounded-full text-sm font-medium text-center inline-flex items-center justify-center gap-2">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Umów spotkanie
+        </a>
+        <a href="#uslugi" class="btn-outline px-8 py-4 rounded-full text-sm font-medium text-center">
+          Zobacz usługi
+        </a>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 mt-14 fade-in" style="transition-delay:0.45s">
+        <div class="flex items-center gap-2">
+          <svg class="text-gold-400" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span class="text-white/60 text-xs font-sans">Licencjonowany notariusz</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="text-gold-400" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span class="text-white/60 text-xs font-sans">Szybka realizacja</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="text-gold-400" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span class="text-white/60 text-xs font-sans">Indywidualne podejście</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-40" aria-hidden="true">
+    <span class="text-white/50 text-xs tracking-widest uppercase font-sans">Przewiń</span>
+    <svg class="text-gold-400 animate-bounce" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="bg-navy-900 border-y border-gold-600/20 py-10" aria-label="Statystyki kancelarii">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div class="fade-in"><div class="stat-number">15+</div><div class="font-sans text-white/50 text-xs tracking-wider uppercase mt-1">Lat doświadczenia</div></div>
+      <div class="fade-in" style="transition-delay:0.1s"><div class="stat-number">500+</div><div class="font-sans text-white/50 text-xs tracking-wider uppercase mt-1">Klientów rocznie</div></div>
+      <div class="fade-in" style="transition-delay:0.2s"><div class="stat-number">6</div><div class="font-sans text-white/50 text-xs tracking-wider uppercase mt-1">Rodzajów usług</div></div>
+      <div class="fade-in" style="transition-delay:0.3s"><div class="stat-number">5★</div><div class="font-sans text-white/50 text-xs tracking-wider uppercase mt-1">Ocena w Google</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="o-nas" class="section-light py-24 md:py-32" aria-labelledby="about-heading">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+      <div class="fade-in">
+        <div class="flex items-center gap-3 mb-6">
+          <div class="gold-line"></div>
+          <span class="font-sans text-gold-600 text-xs tracking-widest uppercase">O Kancelarii</span>
+        </div>
+        <h2 id="about-heading" class="font-serif text-4xl md:text-5xl font-light text-navy-900 leading-tight mb-6">
+          Zaufanie budowane<br><em class="text-gold-500">latami praktyki</em>
+        </h2>
+        <p class="font-sans text-navy-800/70 leading-relaxed mb-5">
+          Kancelaria Notarialna Barbara Komar-Wdowik to miejsce, gdzie każdy klient traktowany jest z należytą uwagą i szacunkiem. Posiadamy wieloletnie doświadczenie w świadczeniu usług notarialnych na terenie Andrychowa i całego powiatu wadowickiego.
+        </p>
+        <p class="font-sans text-navy-800/70 leading-relaxed mb-5">
+          Naszym priorytetem jest nie tylko techniczna poprawność sporządzanych aktów notarialnych, ale przede wszystkim pełne zrozumienie przez klienta konsekwencji prawnych każdej czynności. Tłumaczymy procedury, doradzamy i dbamy o bezpieczeństwo prawne Twoich transakcji.
+        </p>
+        <p class="font-sans text-navy-800/70 leading-relaxed mb-10">
+          Kancelaria mieści się przy ulicy Krakowskiej 140a w Andrychowie – w dogodnej lokalizacji, z możliwością parkowania. Przyjmujemy zarówno osoby fizyczne, rodziny, jak i przedsiębiorców.
+        </p>
+        <a href="#kontakt" class="btn-gold inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-sm font-medium">
+          Skontaktuj się
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="fade-in" style="transition-delay:0.15s">
+        <div class="relative">
+          <div class="bg-navy-900 rounded-3xl p-8 md:p-10 text-white relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-40 h-40 bg-gradient-to-br from-gold-600/10 to-transparent rounded-full -translate-y-1/2 translate-x-1/2" aria-hidden="true"></div>
+            <div class="relative">
+              <div class="font-serif text-6xl text-gold-500 leading-none mb-4" aria-hidden="true">"</div>
+              <blockquote class="font-serif text-xl text-white/90 leading-relaxed mb-6 italic">
+                Naszą misją jest zapewnienie klientom bezpieczeństwa prawnego i pełnego zrozumienia każdej czynności notarialnej.
+              </blockquote>
+              <div class="border-t border-white/10 pt-6">
+                <div class="font-sans font-medium text-white">Barbara Komar-Wdowik</div>
+                <div class="font-sans text-gold-400 text-sm mt-1">Notariusz · Andrychów</div>
+              </div>
+            </div>
+          </div>
+          <div class="absolute -bottom-4 -left-4 bg-white rounded-2xl p-4 shadow-xl border border-cream-200">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 bg-navy-900 rounded-xl flex items-center justify-center">
+                <svg class="text-gold-400" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <div class="font-sans text-xs font-semibold text-navy-900">Zaufana kancelaria</div>
+                <div class="font-sans text-xs text-navy-900/50">od lat w Andrychowie</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="uslugi" class="section-cream py-24 md:py-32" aria-labelledby="services-heading">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 fade-in">
+      <div class="flex items-center gap-3 justify-center mb-4">
+        <div class="gold-line"></div>
+        <span class="font-sans text-gold-600 text-xs tracking-widest uppercase">Zakres usług</span>
+        <div class="gold-line"></div>
+      </div>
+      <h2 id="services-heading" class="font-serif text-4xl md:text-5xl font-light text-navy-900 leading-tight mb-4">
+        Usługi notarialne<br><em class="text-gold-500">w Andrychowie</em>
+      </h2>
+      <p class="font-sans text-navy-800/60 max-w-xl mx-auto leading-relaxed">
+        Świadczymy kompleksowe usługi notarialne dla osób prywatnych, rodzin i przedsiębiorców. Każda sprawa traktowana jest indywidualnie.
+      </p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <article class="service-card bg-white rounded-2xl p-7 fade-in" style="transition-delay:0.05s" aria-labelledby="svc1">
+        <div class="service-icon mb-5" aria-hidden="true">📜</div>
+        <h3 id="svc1" class="font-serif text-xl font-medium text-navy-900 mb-3">Sporządzanie aktów notarialnych</h3>
+        <p class="font-sans text-navy-800/60 text-sm leading-relaxed">Profesjonalne sporządzanie aktów notarialnych zgodnie z obowiązującym prawem. Akty notarialne Andrychów – kompleksowa obsługa.</p>
+        <div class="mt-5 pt-5 border-t border-cream-200">
+          <a href="#kontakt" class="font-sans text-gold-600 text-sm font-medium hover:text-gold-500 transition-colors inline-flex items-center gap-1">Zapytaj o usługę <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="service-card bg-white rounded-2xl p-7 fade-in" style="transition-delay:0.1s" aria-labelledby="svc2">
+        <div class="service-icon mb-5" aria-hidden="true">🏠</div>
+        <h3 id="svc2" class="font-serif text-xl font-medium text-navy-900 mb-3">Umowy sprzedaży nieruchomości</h3>
+        <p class="font-sans text-navy-800/60 text-sm leading-relaxed">Notariusz Andrychów – umowy sprzedaży nieruchomości sporządzane bezpiecznie i zgodnie z wymogami prawa. Zakup i sprzedaż domów, mieszkań, gruntów.</p>
+        <div class="mt-5 pt-5 border-t border-cream-200">
+          <a href="#kontakt" class="font-sans text-gold-600 text-sm font-medium hover:text-gold-500 transition-colors inline-flex items-center gap-1">Zapytaj o usługę <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="service-card bg-white rounded-2xl p-7 fade-in" style="transition-delay:0.15s" aria-labelledby="svc3">
+        <div class="service-icon mb-5" aria-hidden="true">🤝</div>
+        <h3 id="svc3" class="font-serif text-xl font-medium text-navy-900 mb-3">Umowy darowizny</h3>
+        <p class="font-sans text-navy-800/60 text-sm leading-relaxed">Notariusz Andrychów darowizna – sporządzamy umowy darowizny nieruchomości, gotówki i innych składników majątkowych dla rodziny i bliskich.</p>
+        <div class="mt-5 pt-5 border-t border-cream-200">
+          <a href="#kontakt" class="font-sans text-gold-600 text-sm font-medium hover:text-gold-500 transition-colors inline-flex items-center gap-1">Zapytaj o usługę <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="service-card bg-white rounded-2xl p-7 fade-in" style="transition-delay:0.2s" aria-labelledby="svc4">
+        <div class="service-icon mb-5" aria-hidden="true">✍️</div>
+        <h3 id="svc4" class="font-serif text-xl font-medium text-navy-900 mb-3">Pełnomocnictwa</h3>
+        <p class="font-sans text-navy-800/60 text-sm leading-relaxed">Notariusz Andrychów pełnomocnictwo – sporządzamy pełnomocnictwa ogólne, szczególne i rodzajowe, umożliwiające działanie w imieniu mocodawcy.</p>
+        <div class="mt-5 pt-5 border-t border-cream-200">
+          <a href="#kontakt" class="font-sans text-gold-600 text-sm font-medium hover:text-gold-500 transition-colors inline-flex items-center gap-1">Zapytaj o usługę <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="service-card bg-white rounded-2xl p-7 fade-in" style="transition-delay:0.25s" aria-labelledby="svc5">
+        <div class="service-icon mb-5" aria-hidden="true">🔏</div>
+        <h3 id="svc5" class="font-serif text-xl font-medium text-navy-900 mb-3">Poświadczenia dokumentów</h3>
+        <p class="font-sans text-navy-800/60 text-sm leading-relaxed">Poświadczenia własnoręczności podpisów, zgodności odpisów z oryginałem oraz daty okazania dokumentu – szybko i profesjonalnie.</p>
+        <div class="mt-5 pt-5 border-t border-cream-200">
+          <a href="#kontakt" class="font-sans text-gold-600 text-sm font-medium hover:text-gold-500 transition-colors inline-flex items-center gap-1">Zapytaj o usługę <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+      <article class="service-card bg-navy-900 rounded-2xl p-7 fade-in" style="transition-delay:0.3s" aria-labelledby="svc6">
+        <div class="service-icon mb-5" style="background:rgba(196,164,90,0.2);border-color:rgba(196,164,90,0.4)" aria-hidden="true">⚖️</div>
+        <h3 id="svc6" class="font-serif text-xl font-medium text-white mb-3">Doradztwo notarialne</h3>
+        <p class="text-white/60 text-sm leading-relaxed font-sans">Kancelaria notarialna Andrychów – indywidualne doradztwo w zakresie prawa notarialnego. Pomożemy wybrać najlepsze rozwiązanie prawne dla Twojej sytuacji.</p>
+        <div class="mt-5 pt-5 border-t border-white/10">
+          <a href="#kontakt" class="font-sans text-gold-400 text-sm font-medium hover:text-gold-300 transition-colors inline-flex items-center gap-1">Zapytaj o usługę <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="opinie" class="section-dark py-24 md:py-32" aria-labelledby="testimonials-heading">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 fade-in">
+      <div class="flex items-center gap-3 justify-center mb-4">
+        <div class="gold-line"></div>
+        <span class="font-sans text-gold-400 text-xs tracking-widest uppercase">Opinie klientów</span>
+        <div class="gold-line"></div>
+      </div>
+      <h2 id="testimonials-heading" class="font-serif text-4xl md:text-5xl font-light text-white leading-tight mb-4">
+        Co mówią o nas<br><em class="text-gold-400">nasi klienci</em>
+      </h2>
+      <p class="font-sans text-white/50 max-w-md mx-auto text-sm leading-relaxed mb-6">Prawdziwe opinie z Google – notariusz Andrychów oceniany przez zadowolonych klientów.</p>
+      <div class="inline-flex items-center gap-3 bg-white/5 border border-white/10 rounded-full px-5 py-2.5">
+        <span class="stars text-sm" aria-label="5 gwiazdek">★★★★★</span>
+        <span class="font-sans text-white text-sm font-medium">5.0</span>
+        <span class="text-white/40 text-xs font-sans">w Google Reviews</span>
+      </div>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+      <article class="testimonial-card bg-white/5 border border-white/10 rounded-2xl p-6 fade-in" style="transition-delay:0.05s">
+        <div class="stars text-sm mb-4" aria-label="5 gwiazdek">★★★★★</div>
+        <blockquote class="font-serif text-lg text-white/90 italic leading-relaxed mb-5">"Polecam bardzo kancelarię. Panie przemiłe, zawsze uśmiechnięte. To najlepsza w okolicy kancelaria."</blockquote>
+        <footer class="flex items-center gap-3 pt-4 border-t border-white/10">
+          <div class="w-9 h-9 rounded-full bg-gold-600/20 border border-gold-600/30 flex items-center justify-center font-serif text-gold-400 font-semibold text-sm" aria-hidden="true">P</div>
+          <div><cite class="font-sans text-white text-sm font-medium not-italic">Paulinka</cite><div class="font-sans text-white/40 text-xs">Klient kancelarii</div></div>
+        </footer>
+      </article>
+
+      <article class="testimonial-card bg-white/5 border border-white/10 rounded-2xl p-6 fade-in" style="transition-delay:0.1s">
+        <div class="stars text-sm mb-4" aria-label="5 gwiazdek">★★★★★</div>
+        <blockquote class="font-serif text-lg text-white/90 italic leading-relaxed mb-5">"Serdecznie dziękuję za szybkie załatwienie pilnej sprawy. Doceniam profesjonalizm i sprawność."</blockquote>
+        <footer class="flex items-center gap-3 pt-4 border-t border-white/10">
+          <div class="w-9 h-9 rounded-full bg-gold-600/20 border border-gold-600/30 flex items-center justify-center font-serif text-gold-400 font-semibold text-sm" aria-hidden="true">S</div>
+          <div><cite class="font-sans text-white text-sm font-medium not-italic">Sylwia Czech</cite><div class="font-sans text-white/40 text-xs">Klient kancelarii</div></div>
+        </footer>
+      </article>
+
+      <article class="testimonial-card bg-white/5 border border-gold-600/20 rounded-2xl p-6 fade-in" style="transition-delay:0.15s">
+        <div class="stars text-sm mb-4" aria-label="5 gwiazdek">★★★★★</div>
+        <blockquote class="font-serif text-lg text-white/90 italic leading-relaxed mb-5">"Obsługa była na wysokim poziomie – notariusz bardzo kompetentny i cierpliwy."</blockquote>
+        <footer class="flex items-center gap-3 pt-4 border-t border-white/10">
+          <div class="w-9 h-9 rounded-full bg-gold-600/20 border border-gold-600/30 flex items-center justify-center font-serif text-gold-400 font-semibold text-sm" aria-hidden="true">T</div>
+          <div><cite class="font-sans text-white text-sm font-medium not-italic">Tymoteusz W.</cite><div class="font-sans text-white/40 text-xs">Klient kancelarii</div></div>
+        </footer>
+      </article>
+
+      <article class="testimonial-card bg-white/5 border border-white/10 rounded-2xl p-6 fade-in" style="transition-delay:0.2s">
+        <div class="stars text-sm mb-4" aria-label="5 gwiazdek">★★★★★</div>
+        <blockquote class="font-serif text-lg text-white/90 italic leading-relaxed mb-5">"Bardzo miła Pani notariusz. Umiała doradzić i pomóc."</blockquote>
+        <footer class="flex items-center gap-3 pt-4 border-t border-white/10">
+          <div class="w-9 h-9 rounded-full bg-gold-600/20 border border-gold-600/30 flex items-center justify-center font-serif text-gold-400 font-semibold text-sm" aria-hidden="true">A</div>
+          <div><cite class="font-sans text-white text-sm font-medium not-italic">Agnieszka Łysoń</cite><div class="font-sans text-white/40 text-xs">Klient kancelarii</div></div>
+        </footer>
+      </article>
+
+      <article class="testimonial-card bg-white/5 border border-white/10 rounded-2xl p-6 fade-in" style="transition-delay:0.25s">
+        <div class="stars text-sm mb-4" aria-label="5 gwiazdek">★★★★★</div>
+        <blockquote class="font-serif text-lg text-white/90 italic leading-relaxed mb-5">"Profesjonalnie i rzeczowo. Pani Notariusz i jej pracownice bardzo pomocne."</blockquote>
+        <footer class="flex items-center gap-3 pt-4 border-t border-white/10">
+          <div class="w-9 h-9 rounded-full bg-gold-600/20 border border-gold-600/30 flex items-center justify-center font-serif text-gold-400 font-semibold text-sm" aria-hidden="true">P</div>
+          <div><cite class="font-sans text-white text-sm font-medium not-italic">Paweł Jacek Smolec</cite><div class="font-sans text-white/40 text-xs">Klient kancelarii</div></div>
+        </footer>
+      </article>
+
+      <div class="bg-gradient-to-br from-gold-600/20 to-gold-600/5 border border-gold-600/30 rounded-2xl p-6 fade-in flex flex-col justify-between" style="transition-delay:0.3s">
+        <div>
+          <div class="font-serif text-3xl text-gold-400 mb-3" aria-hidden="true">★</div>
+          <h3 class="font-serif text-xl text-white font-medium mb-2">Masz pytania?</h3>
+          <p class="font-sans text-white/60 text-sm leading-relaxed">Skontaktuj się z nami i dowiedz się, jak możemy Ci pomóc w kwestiach notarialnych w Andrychowie.</p>
+        </div>
+        <a href="#kontakt" class="btn-gold mt-6 px-6 py-3 rounded-full text-sm font-medium text-center block">Umów wizytę</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section-light py-24 md:py-32" aria-labelledby="faq-heading">
+  <div class="max-w-3xl mx-auto px-6">
+    <div class="text-center mb-14 fade-in">
+      <div class="flex items-center gap-3 justify-center mb-4">
+        <div class="gold-line"></div>
+        <span class="font-sans text-gold-600 text-xs tracking-widest uppercase">Często zadawane pytania</span>
+        <div class="gold-line"></div>
+      </div>
+      <h2 id="faq-heading" class="font-serif text-4xl md:text-5xl font-light text-navy-900 leading-tight mb-4">
+        Masz pytania?<br><em class="text-gold-500">Mamy odpowiedzi.</em>
+      </h2>
+    </div>
+    <div class="space-y-3">
+
+      <div class="faq-item fade-in">
+        <details class="bg-white border border-cream-200 rounded-2xl overflow-hidden">
+          <summary class="flex items-center justify-between px-7 py-5 cursor-pointer select-none">
+            <h3 class="font-sans text-navy-900 font-medium text-base pr-4">Ile kosztuje wizyta u notariusza?</h3>
+            <span class="faq-arrow text-gold-500 flex-shrink-0" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="px-7 pb-6 border-t border-cream-200">
+            <p class="font-sans text-navy-800/65 text-sm leading-relaxed pt-4">Opłaty notarialne reguluje rozporządzenie Ministra Sprawiedliwości w sprawie maksymalnych stawek taksy notarialnej. Wysokość wynagrodzenia zależy od rodzaju czynności i wartości przedmiotu. Przed wizytą chętnie udzielimy Państwu informacji o przybliżonych kosztach – prosimy o kontakt telefoniczny lub mailowy.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay:0.05s">
+        <details class="bg-white border border-cream-200 rounded-2xl overflow-hidden">
+          <summary class="flex items-center justify-between px-7 py-5 cursor-pointer select-none">
+            <h3 class="font-sans text-navy-900 font-medium text-base pr-4">Jak przygotować się do podpisania aktu notarialnego?</h3>
+            <span class="faq-arrow text-gold-500 flex-shrink-0" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="px-7 pb-6 border-t border-cream-200">
+            <p class="font-sans text-navy-800/65 text-sm leading-relaxed pt-4">Przede wszystkim warto zabrać ze sobą ważny dokument tożsamości (dowód osobisty lub paszport). W zależności od rodzaju czynności konieczne mogą być dodatkowe dokumenty. Przed wizytą skontaktuj się z kancelarią – powiemy dokładnie, co przygotować w Twoim konkretnym przypadku.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay:0.1s">
+        <details class="bg-white border border-cream-200 rounded-2xl overflow-hidden">
+          <summary class="flex items-center justify-between px-7 py-5 cursor-pointer select-none">
+            <h3 class="font-sans text-navy-900 font-medium text-base pr-4">Jakie dokumenty są potrzebne przy sprzedaży nieruchomości?</h3>
+            <span class="faq-arrow text-gold-500 flex-shrink-0" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="px-7 pb-6 border-t border-cream-200">
+            <p class="font-sans text-navy-800/65 text-sm leading-relaxed pt-4">Przy sprzedaży nieruchomości potrzebne są m.in.: numer księgi wieczystej, podstawa nabycia nieruchomości (np. akt notarialny zakupu lub postanowienie sądu), zaświadczenie o braku osób zameldowanych, zaświadczenie o niezaleganiu z podatkiem od nieruchomości oraz dokumenty tożsamości stron. W przypadku wątpliwości zadzwoń lub napisz, a pomożemy.</p>
+          </div>
+        </details>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay:0.15s">
+        <details class="bg-white border border-cream-200 rounded-2xl overflow-hidden">
+          <summary class="flex items-center justify-between px-7 py-5 cursor-pointer select-none">
+            <h3 class="font-sans text-navy-900 font-medium text-base pr-4">Czy trzeba umawiać wizytę u notariusza?</h3>
+            <span class="faq-arrow text-gold-500 flex-shrink-0" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></span>
+          </summary>
+          <div class="px-7 pb-6 border-t border-cream-200">
+            <p class="font-sans text-navy-800/65 text-sm leading-relaxed pt-4">Tak, zalecamy wcześniejsze umówienie wizyty telefonicznie lub mailowo. Pozwala to na odpowiednie przygotowanie dokumentów i skrócenie czasu oczekiwania. W pilnych sprawach dokładamy wszelkich starań, aby przyjąć klienta możliwie jak najszybciej.</p>
+          </div>
+        </details>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontakt" class="section-cream py-24 md:py-32" aria-labelledby="contact-heading">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-16 fade-in">
+      <div class="flex items-center gap-3 justify-center mb-4">
+        <div class="gold-line"></div>
+        <span class="font-sans text-gold-600 text-xs tracking-widest uppercase">Skontaktuj się</span>
+        <div class="gold-line"></div>
+      </div>
+      <h2 id="contact-heading" class="font-serif text-4xl md:text-5xl font-light text-navy-900 leading-tight mb-4">
+        Kancelaria Notarialna<br><em class="text-gold-500">Barbara Komar-Wdowik</em>
+      </h2>
+      <p class="font-sans text-navy-800/60 max-w-md mx-auto leading-relaxed">Zapraszamy do kontaktu. Odpowiemy na wszystkie pytania dotyczące usług notarialnych w Andrychowie.</p>
+    </div>
+    <div class="grid lg:grid-cols-2 gap-10">
+
+      <!-- Contact info + map -->
+      <div class="space-y-6 fade-in">
+        <div class="bg-navy-900 rounded-3xl p-8 text-white">
+          <h3 class="font-serif text-xl text-white mb-6">Dane kontaktowe</h3>
+          <div class="space-y-5">
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-gold-600/20 border border-gold-600/30 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="text-gold-400" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="font-sans text-white/50 text-xs uppercase tracking-wider mb-1">Adres</div>
+                <address class="font-sans text-white not-italic text-sm leading-relaxed">Krakowska 140a<br>34-120 Andrychów<br>Polska</address>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-gold-600/20 border border-gold-600/30 flex items-center justify-center flex-shrink-0">
+                <svg class="text-gold-400" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44a2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="font-sans text-white/50 text-xs uppercase tracking-wider mb-1">Telefon</div>
+                <a href="tel:+48000000000" class="font-sans text-white text-sm hover:text-gold-400 transition-colors">+48 000 000 000</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-gold-600/20 border border-gold-600/30 flex items-center justify-center flex-shrink-0">
+                <svg class="text-gold-400" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="font-sans text-white/50 text-xs uppercase tracking-wider mb-1">E-mail</div>
+                <a href="mailto:kancelaria@notariusz-andrychow.pl" class="font-sans text-white text-sm hover:text-gold-400 transition-colors">kancelaria@notariusz-andrychow.pl</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-10 h-10 rounded-xl bg-gold-600/20 border border-gold-600/30 flex items-center justify-center flex-shrink-0">
+                <svg class="text-gold-400" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <div class="font-sans text-white/50 text-xs uppercase tracking-wider mb-1">Godziny pracy</div>
+                <div class="font-sans text-white text-sm leading-relaxed">Poniedziałek – Piątek<br><span class="text-gold-400">8:00 – 16:00</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map -->
+        <div class="rounded-3xl overflow-hidden shadow-xl border border-cream-200" style="height:260px">
+          <iframe
+            title="Lokalizacja Kancelarii Notarialnej Barbara Komar-Wdowik, Krakowska 140a, Andrychów"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2558.5905!2d19.3368!3d49.8543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47168d0a0d4f3b1b%3A0x0!2sKrakowska+140a%2C+34-120+Andrych%C3%B3w!5e0!3m2!1spl!2spl!4v1699999999999!5m2!1spl!2spl"
+            width="100%" height="100%" style="border:0" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Mapa Google – lokalizacja kancelarii notarialnej w Andrychowie">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="fade-in" style="transition-delay:0.15s">
+        <div class="bg-white rounded-3xl p-8 md:p-10 shadow-sm border border-cream-200">
+          <h3 class="font-serif text-2xl text-navy-900 mb-2">Wyślij wiadomość</h3>
+          <p class="font-sans text-navy-800/55 text-sm mb-8">Odpowiemy najszybciej jak to możliwe.</p>
+          <div id="contact-form" role="form" aria-label="Formularz kontaktowy">
+            <div class="grid sm:grid-cols-2 gap-4 mb-4">
+              <div>
+                <label for="fname" class="font-sans text-xs text-navy-900/60 uppercase tracking-wider block mb-2">Imię i nazwisko *</label>
+                <input type="text" id="fname" name="name" required placeholder="Jan Kowalski" class="form-input w-full rounded-xl px-4 py-3.5 text-sm font-sans text-navy-900 placeholder-navy-900/30" aria-required="true" />
+              </div>
+              <div>
+                <label for="fphone" class="font-sans text-xs text-navy-900/60 uppercase tracking-wider block mb-2">Telefon</label>
+                <input type="tel" id="fphone" name="phone" placeholder="+48 000 000 000" class="form-input w-full rounded-xl px-4 py-3.5 text-sm font-sans text-navy-900 placeholder-navy-900/30" />
+              </div>
+            </div>
+            <div class="mb-4">
+              <label for="femail" class="font-sans text-xs text-navy-900/60 uppercase tracking-wider block mb-2">Adres e-mail *</label>
+              <input type="email" id="femail" name="email" required placeholder="jan@example.com" class="form-input w-full rounded-xl px-4 py-3.5 text-sm font-sans text-navy-900 placeholder-navy-900/30" aria-required="true" />
+            </div>
+            <div class="mb-4">
+              <label for="fservice" class="font-sans text-xs text-navy-900/60 uppercase tracking-wider block mb-2">Rodzaj usługi</label>
+              <select id="fservice" name="service" class="form-input w-full rounded-xl px-4 py-3.5 text-sm font-sans text-navy-900 appearance-none">
+                <option value="">Wybierz usługę…</option>
+                <option>Akt notarialny</option>
+                <option>Umowa sprzedaży nieruchomości</option>
+                <option>Umowa darowizny</option>
+                <option>Pełnomocnictwo</option>
+                <option>Poświadczenie dokumentu</option>
+                <option>Doradztwo notarialne</option>
+                <option>Inne</option>
+              </select>
+            </div>
+            <div class="mb-6">
+              <label for="fmessage" class="font-sans text-xs text-navy-900/60 uppercase tracking-wider block mb-2">Wiadomość *</label>
+              <textarea id="fmessage" name="message" required rows="4" placeholder="Opisz sprawę, z którą chcesz się zgłosić…" class="form-input w-full rounded-xl px-4 py-3.5 text-sm font-sans text-navy-900 placeholder-navy-900/30 resize-none" aria-required="true"></textarea>
+            </div>
+            <button type="button" onclick="handleFormSubmit()" class="btn-gold w-full py-4 rounded-xl text-sm font-medium inline-flex items-center justify-center gap-2" aria-label="Wyślij formularz">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Wyślij wiadomość
+            </button>
+            <p class="font-sans text-center text-xs text-navy-900/40 mt-4">Dane przetwarzane zgodnie z RODO. Nie wysyłamy spamu.</p>
+          </div>
+          <div id="form-success" class="hidden text-center py-8">
+            <div class="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="text-green-600" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <h4 class="font-serif text-xl text-navy-900 mb-2">Wiadomość wysłana!</h4>
+            <p class="font-sans text-navy-800/60 text-sm">Odpowiemy tak szybko, jak to możliwe.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="section-dark border-t border-white/5" role="contentinfo">
+  <div class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-3 gap-12 mb-12">
+      <div>
+        <div class="font-serif text-xl text-white font-medium mb-1">Kancelaria Notarialna</div>
+        <div class="font-sans text-xs text-gold-400 tracking-widest uppercase mb-5">Barbara Komar-Wdowik</div>
+        <address class="font-sans text-white/50 text-sm not-italic leading-relaxed">ul. Krakowska 140a<br>34-120 Andrychów<br>Polska</address>
+      </div>
+      <nav aria-label="Nawigacja w stopce">
+        <h4 class="font-sans text-white text-sm font-medium uppercase tracking-wider mb-5">Szybkie linki</h4>
+        <ul class="space-y-2.5" role="list">
+          <li><a href="#strona-glowna" class="font-sans text-white/50 text-sm hover:text-gold-400 transition-colors">Strona główna</a></li>
+          <li><a href="#o-nas" class="font-sans text-white/50 text-sm hover:text-gold-400 transition-colors">O kancelarii</a></li>
+          <li><a href="#uslugi" class="font-sans text-white/50 text-sm hover:text-gold-400 transition-colors">Usługi notarialne</a></li>
+          <li><a href="#opinie" class="font-sans text-white/50 text-sm hover:text-gold-400 transition-colors">Opinie klientów</a></li>
+          <li><a href="#faq" class="font-sans text-white/50 text-sm hover:text-gold-400 transition-colors">FAQ</a></li>
+          <li><a href="#kontakt" class="font-sans text-white/50 text-sm hover:text-gold-400 transition-colors">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4 class="font-sans text-white text-sm font-medium uppercase tracking-wider mb-5">Usługi</h4>
+        <ul class="space-y-2.5" role="list">
+          <li><span class="font-sans text-white/50 text-sm">Akty notarialne Andrychów</span></li>
+          <li><span class="font-sans text-white/50 text-sm">Umowy sprzedaży nieruchomości</span></li>
+          <li><span class="font-sans text-white/50 text-sm">Umowy darowizny</span></li>
+          <li><span class="font-sans text-white/50 text-sm">Pełnomocnictwa</span></li>
+          <li><span class="font-sans text-white/50 text-sm">Poświadczenia dokumentów</span></li>
+          <li><span class="font-sans text-white/50 text-sm">Doradztwo notarialne</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-sans text-white/30 text-xs text-center sm:text-left">&copy; 2024 Kancelaria Notarialna Barbara Komar-Wdowik. Wszelkie prawa zastrzeżone.</p>
+      <p class="font-sans text-white/20 text-xs">Notariusz Andrychów · Kancelaria Notarialna Andrychów</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = mobileMenu.classList.contains('open');
+    mobileMenu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  function closeMobileMenu() {
+    mobileMenu.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  fadeEls.forEach(el => observer.observe(el));
+
+  // Hero animations immediately
+  document.querySelectorAll('.hero-bg .fade-in').forEach((el, i) => {
+    setTimeout(() => el.classList.add('visible'), 150 + i * 80);
+  });
+
+  function handleFormSubmit() {
+    document.getElementById('contact-form').style.display = 'none';
+    document.getElementById('form-success').classList.remove('hidden');
+  }
+</script>
+</body>
+</html>
